@@ -114,3 +114,35 @@ The supplied project is implemented in Flask and SQLite. If the formal training 
 | Add Course | ![Add Course](docs/evidence/08-add-course-form.png) |
 | Mark Attendance | ![Attendance](docs/evidence/09-mark-attendance.png) |
 | Teacher Dashboard | ![Dashboard](docs/evidence/10-teacher-dashboard.png) |
+
+## Project Screenshots
+
+### Login Page
+![Login](docs/evidence/01-login-page.png)
+
+### Admin Dashboard
+![Admin](docs/evidence/02-admin-dashboard.png)
+
+### Student Management
+![Students](docs/evidence/03-student-management.png)
+
+### Teacher Management
+![Teachers](docs/evidence/04-teacher-management.png)
+
+### Course Management
+![Courses](docs/evidence/05-course-management.png)
+
+### Add Student
+![Add Student](docs/evidence/06-add-student-form.png)
+
+### Add Teacher
+![Add Teacher](docs/evidence/07-add-teacher-form.png)
+
+### Add Course
+![Add Course](docs/evidence/08-add-course-form.png)
+
+### Mark Attendance
+![Attendance](docs/evidence/09-mark-attendance.png)
+
+### Teacher Dashboard
+![Dashboard](docs/evidence/10-teacher-dashboard.png)
